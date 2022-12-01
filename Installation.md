@@ -5,7 +5,7 @@ Please read along to set up your own **Bloggist** instance.
 ## Before you start
 There are some things you will need before you can get started developing with **Bloggist**.
 
-- Apache/Nginx (You can also use [MAMP][mamp] or [XAMPP][xampp], which are available for both macOS and Windows)
+- Apache/Nginx (This guide was built using Nginx on Ubuntu Server 22.04. You can also use [MAMP][mamp] or [XAMPP][xampp], which are available for both macOS and Windows)
 - MySQL server (database server)
 - [VS Code][vscode] (code editor)
 - [Beekeeper Studio][beekeeper] (database management software)
